@@ -17,8 +17,8 @@ class MainActivity : AppCompatActivity() {
         setContentView(b.root)
 
         b.btnTask2.setOnClickListener { startActivity(Intent(this, Task2Activity::class.java)) }
-        b.btnTask3.setOnClickListener { startActivity(Intent(this, Task3Activity::class.java)) }
-        b.btnTask4.setOnClickListener { startActivity(Intent(this, Task4Activity::class.java)) }
+        //b.btnTask3.setOnClickListener { startActivity(Intent(this, Task3Activity::class.java)) }
+        //b.btnTask4.setOnClickListener { startActivity(Intent(this, Task4Activity::class.java)) }
         //b.btnTask5.setOnClickListener { startActivity(Intent(this, Task5Activity::class.java)) }
         //b.btnTask6.setOnClickListener { startActivity(Intent(this, Task6Activity::class.java)) }
         //b.btnTask7.setOnClickListener { startActivity(Intent(this, Task7Activity::class.java)) }
